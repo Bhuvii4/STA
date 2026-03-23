@@ -1,0 +1,5 @@
+com\banking\pages\FundTransferPage.class
+com\banking\pages\DashboardPage.class
+com\banking\pages\StatementPage.class
+com\banking\base\BaseClass.class
+com\banking\pages\LoginPage.class

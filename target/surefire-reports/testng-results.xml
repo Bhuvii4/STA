@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-23T22:59:44 IST" name="Banking Portal Test Suite" finished-at="2026-03-23T23:00:13 IST" duration-ms="28907">
+    <groups>
+    </groups>
+    <test started-at="2026-03-23T22:59:44 IST" name="Customer Journey Tests" finished-at="2026-03-23T23:00:13 IST" duration-ms="28907">
+      <class name="com.banking.tests.CustomerJourneyTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.banking.tests.CustomerJourneyTest@2133814f]" started-at="2026-03-23T22:59:44 IST" name="setUp" finished-at="2026-03-23T22:59:49 IST" duration-ms="4717" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testLogin()[pri:1, instance:com.banking.tests.CustomerJourneyTest@2133814f]" started-at="2026-03-23T22:59:49 IST" name="testLogin" description="Verify successful login to the Banking Portal" finished-at="2026-03-23T22:59:50 IST" duration-ms="1355" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.banking.tests.CustomerJourneyTest@2133814f]" started-at="2026-03-23T22:59:50 IST" name="tearDown" finished-at="2026-03-23T22:59:50 IST" duration-ms="227" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.banking.tests.CustomerJourneyTest@2133814f]" started-at="2026-03-23T22:59:50 IST" name="setUp" finished-at="2026-03-23T22:59:54 IST" duration-ms="3330" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testDashboard()[pri:2, instance:com.banking.tests.CustomerJourneyTest@2133814f]" started-at="2026-03-23T22:59:54 IST" name="testDashboard" description="Verify Dashboard is displayed after login" finished-at="2026-03-23T22:59:56 IST" duration-ms="2655" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDashboard -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.banking.tests.CustomerJourneyTest@2133814f]" started-at="2026-03-23T22:59:56 IST" name="tearDown" finished-at="2026-03-23T22:59:57 IST" duration-ms="249" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.banking.tests.CustomerJourneyTest@2133814f]" started-at="2026-03-23T22:59:57 IST" name="setUp" finished-at="2026-03-23T22:59:58 IST" duration-ms="1428" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testFundTransfer()[pri:3, instance:com.banking.tests.CustomerJourneyTest@2133814f]" started-at="2026-03-23T22:59:58 IST" name="testFundTransfer" description="Verify Fund Transfer functionality" finished-at="2026-03-23T23:00:06 IST" duration-ms="7761" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testFundTransfer -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.banking.tests.CustomerJourneyTest@2133814f]" started-at="2026-03-23T23:00:06 IST" name="tearDown" finished-at="2026-03-23T23:00:06 IST" duration-ms="368" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.banking.tests.CustomerJourneyTest@2133814f]" started-at="2026-03-23T23:00:06 IST" name="setUp" finished-at="2026-03-23T23:00:09 IST" duration-ms="3168" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testViewStatement()[pri:4, instance:com.banking.tests.CustomerJourneyTest@2133814f]" started-at="2026-03-23T23:00:09 IST" name="testViewStatement" description="Verify viewing account Mini Statement" finished-at="2026-03-23T23:00:13 IST" duration-ms="3283" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testViewStatement -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.banking.tests.CustomerJourneyTest@2133814f]" started-at="2026-03-23T23:00:13 IST" name="tearDown" finished-at="2026-03-23T23:00:13 IST" duration-ms="318" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.banking.tests.CustomerJourneyTest -->
+    </test> <!-- Customer Journey Tests -->
+  </suite> <!-- Banking Portal Test Suite -->
+</testng-results>

@@ -1,0 +1,57 @@
+﻿[INFO] Scanning for projects...
+[INFO] 
+[INFO] -----------------< com.banking:banking-pom-framework >------------------
+[INFO] Building Banking POM Framework 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ banking-pom-framework ---
+[INFO] Deleting C:\Users\Bhuvaneshwar\STA PROJECT\target
+[INFO] 
+[INFO] --- resources:3.4.0:resources (default-resources) @ banking-pom-framework ---
+[INFO] skip non existing resourceDirectory C:\Users\Bhuvaneshwar\STA PROJECT\src\main\resources
+[INFO] 
+[INFO] --- compiler:3.12.1:compile (default-compile) @ banking-pom-framework ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 5 source files with javac [debug target 11] to target\classes
+[WARNING] location of system modules is not set in conjunction with -source 11
+  not setting the location of system modules may lead to class files that cannot run on JDK 11
+    --release 11 is recommended instead of -source 11 -target 11 because it sets the location of system modules automatically
+[INFO] 
+[INFO] --- resources:3.4.0:testResources (default-testResources) @ banking-pom-framework ---
+[INFO] skip non existing resourceDirectory C:\Users\Bhuvaneshwar\STA PROJECT\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.12.1:testCompile (default-testCompile) @ banking-pom-framework ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 1 source file with javac [debug target 11] to target\test-classes
+[WARNING] location of system modules is not set in conjunction with -source 11
+  not setting the location of system modules may lead to class files that cannot run on JDK 11
+    --release 11 is recommended instead of -source 11 -target 11 because it sets the location of system modules automatically
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ banking-pom-framework ---
+[INFO] Using auto detected provider org.apache.maven.surefire.testng.TestNGProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running TestSuite
+...
+... TestNG 7.9.0 by CΘdric Beust (cedric@beust.com)
+...
+
+? TEST 1 PASSED: Login successful. Page title = Guru99 Bank Manager HomePage
+? TEST 2 PASSED: Dashboard verified. Welcome message = Welcome To Manager's Page of Guru99 Bank
+? TEST 3 PASSED: Fund transfer form submitted successfully.
+? TEST 4 PASSED: Mini Statement form submitted successfully.
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 36.51 s -- in TestSuite
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  40.718 s
+[INFO] Finished at: 2026-03-23T22:33:01+05:30
+[INFO] ------------------------------------------------------------------------
